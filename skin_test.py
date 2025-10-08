@@ -1,5 +1,5 @@
 import roboflow
-rf = roboflow.Roboflow(api_key="qKUfR8t6QI2opNfSLC3G")
+rf = roboflow.Roboflow(api_key="<YOUR_API_KEY>")
 
 project = rf.workspace().project("spider-angioma-detection-z2xgs")
 version = project.version("1")

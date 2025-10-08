@@ -1,5 +1,5 @@
 import roboflow
-rf = roboflow.Roboflow(api_key="qKUfR8t6QI2opNfSLC3G")
+rf = roboflow.Roboflow(api_key="<YOUR_API_KEY>")
 
 project = rf.workspace().project("urine-color-m6yhm")
 version = project.version("1")
